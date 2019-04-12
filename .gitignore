@@ -1,0 +1,10 @@
+.claude
+MCP_CONFIG.md
+mcp-config.json
+CLAUDE.md
+openspec
+.idea
+*.swp
+.DS_Store
+target
+dependency-reduced-pom.xml
